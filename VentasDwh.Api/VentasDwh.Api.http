@@ -1,0 +1,6 @@
+@VentasDwh.Api_HostAddress = http://localhost:5186
+
+GET {{VentasDwh.Api_HostAddress}}/api/Customers
+Accept: application/json
+
+###
